@@ -63,6 +63,8 @@ button.wa{background:#25d366;color:#08331c;border:0;border-radius:var(--r);paddi
 .log table{width:100%;border-collapse:collapse;font-size:var(--t5)}
 .log th,.log td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--line)}
 .log th{color:var(--muted);font-weight:600;font-size:12px}
+.logwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 calc(-1 * var(--s2))}
+.log table{min-width:100%}.log th,.log td{white-space:nowrap}
 .empty{color:var(--muted);font-size:var(--t5)}
 .foot{font-size:var(--t5);color:var(--muted);text-align:center;padding:var(--s2) 0 var(--s5)}
 .ba{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3)}
@@ -210,10 +212,12 @@ button.wa{background:#25d366;color:#08331c;border:0;border-radius:var(--r);paddi
 <div class="card log">
   <h2>سجل اليوم · مين سأل عن إيه</h2>
   <div class="summary" id="summary" aria-live="polite">النهاردة: صفر استفسارات.</div>
+  <div class="logwrap">
   <table>
     <thead><tr><th>الوقت</th><th>الاسم</th><th>الموبايل</th><th>سأل عن</th><th>المعاينة</th></tr></thead>
     <tbody id="logbody"><tr><td colspan="5" class="empty">لسه مفيش حد سأل النهاردة.</td></tr></tbody>
   </table>
+  </div>
 </div>
 
 <div class="card">
