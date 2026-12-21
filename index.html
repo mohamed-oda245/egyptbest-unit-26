@@ -3,65 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>نسخة تجريبية · وحدة Creek Town من Egypt Best Properties</title>
-<style>
-:root{--ink:#222222;--body:#3f3f3f;--muted:#6a6a6a;--line:#dddddd;--soft:#f7f7f7;--accent:#ff385c;--accent-strong:#e00b41;--bg:#ffffff;--card:#ffffff;--accent2:var(--accent-strong);--brand:var(--accent-strong);--warn:#7a4d00;--warnbg:#fff7e6}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--body);font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.7}
-.wrap{max-width:860px;margin:0 auto;padding:16px}
-.banner{background:var(--warnbg);color:var(--warn);border:1px solid #f0d9a8;border-radius:10px;padding:10px 14px;font-size:14px;margin-bottom:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:16px}
-h1{font-size:26px;font-weight:600;line-height:1.25;margin:0 0 6px;color:var(--ink)}
-.price{font-size:28px;font-weight:600;color:var(--ink);margin:6px 0}
-.meta{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
-.chip{background:var(--soft);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14px}
-.kv{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:15px;margin-top:10px}
-.kv b{color:var(--muted);font-weight:600}
-.src{font-size:13px;color:var(--muted);margin-top:10px}
-.src a{color:var(--accent-strong)}
-.chat{display:flex;flex-direction:column;gap:10px;min-height:120px}
-.msg{max-width:86%;padding:10px 13px;border-radius:14px;font-size:15px;white-space:pre-wrap}
-.bot{background:var(--soft);border:1px solid var(--line);align-self:flex-start;border-bottom-right-radius:4px}
-.me{background:var(--accent-strong);color:#fff;align-self:flex-end;border-bottom-left-radius:4px}
-.quick{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.quick button{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;cursor:pointer;color:var(--ink)}
-.quick button:hover{border-color:var(--accent-strong);color:var(--accent-strong)}
-form{display:grid;gap:10px;margin-top:8px}
-input,select{width:100%;padding:12px;border:1px solid var(--line);border-radius:10px;font-size:16px;font-family:inherit;background:#fff}
-button.go{background:var(--accent-strong);color:#fff;border:0;border-radius:10px;padding:13px;font-size:16px;font-weight:600;cursor:pointer}
-button.go:hover{background:#b3123f}
-button.wa{background:#25d366;color:#08331c;border:0;border-radius:10px;padding:12px;font-size:15px;font-weight:700;cursor:pointer;width:100%;margin-top:8px}
-.log table{width:100%;border-collapse:collapse;font-size:14px}
-.log th,.log td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--line)}
-.log th{color:var(--muted);font-weight:600;font-size:13px}
-.empty{color:var(--muted);font-size:14px}
-.foot{font-size:13px;color:var(--muted);text-align:center;padding:8px 0 24px}
-h2{font-size:22px;font-weight:600;margin:0 0 10px;color:var(--ink)}
-.ba{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.ba-col{background:#fbfcfc;border:1px solid var(--line);border-radius:12px;padding:12px}
-.ba-col.now{background:var(--soft);border-color:var(--line)}
-.ba-h{font-weight:700;font-size:15px;margin-bottom:6px}
-.ba ul{margin:0;padding-inline-start:18px;font-size:14px}
-.ba li{margin:4px 0}
-.wa-card{background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:12px;max-width:560px}
-.wa-head{display:flex;align-items:center;gap:8px;margin-bottom:8px}
-.wa-av{background:var(--accent-strong);color:#fff;border-radius:50%;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;font-size:11px}
-.wa-name{font-size:13px;color:var(--muted)}
-.wa-body{background:#fff;border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.9;white-space:pre-wrap}
-.mail{margin-top:12px;border:1px solid var(--line);border-radius:12px;padding:12px;background:#fbfcfc}
-.mail-h{font-size:13px;color:var(--muted);margin-bottom:6px}
-.mail-body{font-size:14px;line-height:1.8}
-.gap{display:grid;gap:8px;margin-top:10px}
-.gap-row{display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px}
-.gap-row b{font-weight:600}
-.gap-row button{background:#fff;border:1px solid var(--accent-strong);color:var(--accent-strong);border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer;white-space:nowrap}
-.summary{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px;margin-bottom:10px}
-.toggle{display:flex;gap:6px;justify-content:flex-end;margin-bottom:10px}
-.toggle button{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;cursor:pointer}
-.toggle button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
-@media(max-width:640px){.ba{grid-template-columns:1fr}}
-.computed{display:block;font-size:12px;color:var(--muted);margin-top:2px}
-</style>
+<title>نسخة تجريبية · وحدة في Sun Capital من Egypt Best Properties</title>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -70,7 +12,7 @@ h2{font-size:22px;font-weight:600;margin:0 0 10px;color:var(--ink)}
   "name": "Landscape View Unit with Easy Installments at Creek Town",
   "url": "https://egyptbestproperties.com/en/property/26-landscape-view-unit-with-easy-installments-at-creek-town",
   "about": {
-    "@type": "Apartment",
+    "@type": "Residence",
     "numberOfRooms": 4,
     "numberOfBathroomsTotal": 3,
     "floorSize": { "@type": "QuantitativeValue", "value": 156, "unitCode": "MTK" }
@@ -79,31 +21,96 @@ h2{font-size:22px;font-weight:600;margin:0 0 10px;color:var(--ink)}
   "spatialCoverage": { "@type": "Place", "name": "Sun Capital Compound, 6th of October, Egypt" }
 }
 </script>
+<style>
+:root{
+  --ink:#222222;--body:#3f3f3f;--muted:#6a6a6a;--line:#dddddd;--soft:#f7f7f7;
+  --accent:#ff385c;--accent-strong:#e00b41;--bg:#ffffff;--card:#ffffff;
+  --t1:28px;--t2:22px;--t3:17px;--t4:15px;--t5:13px;
+  --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;
+  --r:14px;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--body);font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.7;font-size:var(--t4)}
+.wrap{max-width:860px;margin:0 auto;padding:var(--s4) var(--s4) 96px}
+.banner{background:#fff7e6;color:#7a4d00;border:1px solid #f0d9a8;border-radius:var(--r);padding:var(--s3) var(--s4);font-size:var(--t5);margin-bottom:var(--s4)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:var(--s5);margin-bottom:var(--s4)}
+h1{font-size:var(--t1);font-weight:600;line-height:1.3;margin:0 0 var(--s2);color:var(--ink)}
+h2{font-size:var(--t2);font-weight:600;margin:0 0 var(--s3);color:var(--ink)}
+.price{font-size:var(--t1);font-weight:600;color:var(--ink);margin:var(--s2) 0 var(--s1)}
+.perm2{font-size:var(--t5);color:var(--muted);margin-bottom:var(--s3)}
+.chips{display:flex;flex-wrap:wrap;gap:var(--s2);margin:var(--s3) 0}
+.chip{background:var(--soft);color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:var(--t5)}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:var(--s2) var(--s4);font-size:var(--t4);margin-top:var(--s3)}
+.kv b{color:var(--muted);font-weight:600}
+.computed{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+.src{font-size:var(--t5);color:var(--muted);margin-top:var(--s3)}
+.src a{color:var(--accent-strong)}
+.chat{display:flex;flex-direction:column;gap:var(--s3);min-height:110px}
+.msg{max-width:86%;padding:10px 14px;border-radius:var(--r);font-size:var(--t4);white-space:pre-wrap}
+.bot{background:var(--soft);border:1px solid var(--line);align-self:flex-start}
+.me{background:var(--accent-strong);color:#fff;align-self:flex-end}
+.quick{display:flex;flex-wrap:wrap;gap:var(--s2);margin-top:var(--s3)}
+.quick button,.choice{background:#fff;border:1px solid var(--line);border-radius:999px;padding:9px 14px;font-size:var(--t5);cursor:pointer;color:var(--ink);font-family:inherit}
+.quick button:hover{border-color:var(--accent-strong);color:var(--accent-strong)}
+form{display:grid;gap:var(--s3);margin-top:var(--s2)}
+input{width:100%;padding:13px;border:1px solid var(--line);border-radius:var(--r);font-size:var(--t4);font-family:inherit;background:#fff}
+button.go{background:var(--accent-strong);color:#fff;border:0;border-radius:var(--r);padding:14px;font-size:var(--t3);font-weight:600;cursor:pointer;font-family:inherit}
+button.go:hover{background:#b3123f}
+.next{font-size:var(--t5);color:var(--muted);margin-top:var(--s2)}
+button.wa{background:#25d366;color:#08331c;border:0;border-radius:var(--r);padding:13px;font-size:var(--t4);font-weight:700;cursor:pointer;width:100%;margin-top:var(--s3);font-family:inherit}
+.pickrow{display:flex;flex-wrap:wrap;gap:var(--s2)}
+.pickrow .choice.on{background:var(--accent-strong);color:#fff;border-color:var(--accent-strong)}
+.log table{width:100%;border-collapse:collapse;font-size:var(--t5)}
+.log th,.log td{text-align:right;padding:8px 6px;border-bottom:1px solid var(--line)}
+.log th{color:var(--muted);font-weight:600;font-size:12px}
+.empty{color:var(--muted);font-size:var(--t5)}
+.foot{font-size:var(--t5);color:var(--muted);text-align:center;padding:var(--s2) 0 var(--s5)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3)}
+.ba-col{background:#fbfbfb;border:1px solid var(--line);border-radius:var(--r);padding:var(--s4)}
+.ba-col.now{background:var(--soft)}
+.ba-h{font-weight:600;font-size:var(--t4);margin-bottom:var(--s2);color:var(--ink)}
+.ba ul{margin:0;padding-inline-start:18px;font-size:var(--t5)}
+.ba li{margin:4px 0}
+.wa-card{background:var(--soft);border:1px solid var(--line);border-radius:var(--r);padding:var(--s3);max-width:560px}
+.wa-head{display:flex;align-items:center;gap:var(--s2);margin-bottom:var(--s2)}
+.wa-av{background:var(--accent-strong);color:#fff;border-radius:50%;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;font-size:11px}
+.wa-name{font-size:12px;color:var(--muted)}
+.wa-body{background:#fff;border-radius:10px;padding:10px 12px;font-size:var(--t5);line-height:1.9;white-space:pre-wrap}
+.mail{margin-top:var(--s3);border:1px solid var(--line);border-radius:var(--r);padding:var(--s3);background:#fbfbfb}
+.mail-h{font-size:12px;color:var(--muted);margin-bottom:var(--s1)}
+.mail-body{font-size:var(--t5);line-height:1.8}
+.gap{display:grid;gap:var(--s2);margin-top:var(--s3)}
+.gap-row{display:flex;justify-content:space-between;align-items:center;gap:var(--s3);border:1px solid var(--line);border-radius:var(--r);padding:10px 12px;font-size:var(--t5)}
+.gap-row button{background:#fff;border:1px solid var(--accent-strong);color:var(--accent-strong);border-radius:999px;padding:6px 12px;font-size:12px;cursor:pointer;white-space:nowrap;font-family:inherit}
+.summary{background:var(--soft);border:1px solid var(--line);border-radius:var(--r);padding:10px 12px;font-size:var(--t5);margin-bottom:var(--s3)}
+.sticky{position:fixed;inset-inline:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:10px var(--s4);display:none;gap:var(--s2);align-items:center;justify-content:space-between;z-index:9}
+.sticky .p{font-size:var(--t4);font-weight:600;color:var(--ink)}
+.sticky a{background:var(--accent-strong);color:#fff;text-decoration:none;border-radius:999px;padding:11px 18px;font-size:var(--t4);font-weight:600}
+@media(max-width:640px){.ba{grid-template-columns:1fr}.sticky{display:flex}.wrap{padding-bottom:110px}}
+</style>
 </head>
 <body>
 <main class="wrap">
-
+<div class="banner">
+نسخة تجريبية من <b>the5vs</b> على وحدة حقيقية معروضة على موقع Egypt Best Properties. الصفحة دي مش تابعة للمكتب، ومفيش فيها أي بيانات غير اللي المكتب ناشرها بنفسه.
+</div>
 
 <div class="card">
-  <h1>Landscape View Unit with Easy Installments at Creek Town</h1>
-  <div class="price">٢٨,٢١٩,٠٠٠ جنيه</div>
-  <div class="meta">
-    <span class="chip">٤ غرف</span><span class="chip">٣ حمامات</span><span class="chip">١٥٦ م²</span><span class="chip">Sun Capital · ٦ أكتوبر</span>
+  <h1>وحدة 156 متر بإطلالة، 4 غرف و3 حمامات، في Sun Capital بمدينة 6 أكتوبر، وبتقسيط</h1>
+  <div class="price">28,219,000 جنيه</div>
+  <div class="perm2">180,891 جنيه للمتر · محسوب من السعر والمساحة اللي على صفحة المكتب</div>
+  <div class="chips">
+    <span class="chip">156 م²</span><span class="chip">4 غرف</span><span class="chip">3 حمامات</span><span class="chip">Sun Capital · 6 أكتوبر</span>
   </div>
   <div class="kv">
-    <b>الغرف</b><span>٤ غرف</span>
-    <b>الحمامات</b><span>٣ حمامات</span>
-    <b>المساحة</b><span>١٥٦ م²</span>
-    <b>المكان</b><span>Sun Capital Compound، ٦ أكتوبر</span>
     <b>الغرض</b><span>بيع · سكني · عرض أولي (Primary)</span>
-    <b>السعر</b><span>٢٨,٢١٩,٠٠٠ جنيه</span>
     <b>الإطلالة</b><span>Landscape View، من عنوان الوحدة على صفحة المكتب</span>
     <b>التشطيب</b><span>غير منشور على صفحة المكتب</span>
     <b>طريقة الدفع</b><span>غير منشورة على صفحة المكتب</span>
-    <b>سعر المتر</b><span>١٨٠,٨٩١ جنيه/م² <span class="computed">محسوب: ٢٨,٢١٩,٠٠٠ ÷ ١٥٦، مش رقم من المكتب</span></span>
     <b>المطور</b><span>Arabia Holding</span>
+    <b>الكمبوند</b><span>Sun Capital Compound، 6 أكتوبر</span>
   </div>
-  <div class="src">كل الأرقام فوق من صفحة المكتب نفسها، مقروءة ٢١ ديسمبر ٢٠٢٦: <a href="https://egyptbestproperties.com/en/property/26-landscape-view-unit-with-easy-installments-at-creek-town" target="_blank" rel="noopener">صفحة الوحدة</a></div>
+  <div class="src">كل الأرقام فوق من صفحة المكتب نفسها، مقروءة 21 ديسمبر 2026: <a href="https://egyptbestproperties.com/en/property/26-landscape-view-unit-with-easy-installments-at-creek-town" target="_blank" rel="noopener">صفحة الوحدة</a>. العنوان اللي المكتب كاتبه على الصفحة اسمه Creek Town، وبيانات الكمبوند بتقول Sun Capital في 6 أكتوبر، والصفحة دي بتنقل الاتنين زي ما هما.</div>
 </div>
 
 <div class="card">
@@ -123,33 +130,39 @@ h2{font-size:22px;font-weight:600;margin:0 0 10px;color:var(--ink)}
     <div class="msg bot">أهلًا بيك. أنا مساعد بيجاوب على أسئلة الوحدة دي من البيانات اللي المكتب ناشرها. اسأل عن السعر أو المساحة أو المكان، أو قولّي عايز تكلم حد.</div>
   </div>
   <div class="quick">
-    <button data-q="السعر كام؟">السعر كام؟</button>
-    <button data-q="المساحة كام؟">المساحة كام؟</button>
-    <button data-q="فين المكان؟">فين المكان؟</button>
-    <button data-q="مين المطور؟">مين المطور؟</button>
-    <button data-q="الدفع والتقسيط؟">الدفع والتقسيط؟</button>
-    <button data-q="عايز أكلم حد">عايز أكلم حد</button>
+    <button type="button" data-q="السعر كام؟">السعر كام؟</button>
+    <button type="button" data-q="المساحة كام؟">المساحة كام؟</button>
+    <button type="button" data-q="فين المكان؟">فين المكان؟</button>
+    <button type="button" data-q="مين المطور؟">مين المطور؟</button>
+    <button type="button" data-q="الدفع والتقسيط؟">الدفع والتقسيط؟</button>
+    <button type="button" data-q="عايز أكلم حد">عايز أكلم حد</button>
   </div>
 </div>
 
 <div class="card" id="leadcard">
-  <h2>سيب رقمك · واختار ميعاد معاينة يناسبك</h2>
+  <h2>سيب رقمك · واختار ميعاد معاينة</h2>
   <form id="lead">
     <input id="name" placeholder="الاسم" aria-label="الاسم" autocomplete="name" required>
     <input id="phone" placeholder="الموبايل" aria-label="رقم الموبايل" inputmode="tel" autocomplete="tel" required>
-    <select id="day" aria-label="يوم المعاينة">
-      <option value="">ميعاد المعاينة: أي يوم يناسبكم</option>
-      <option value="السبت">السبت</option><option value="الأحد">الأحد</option><option value="الاثنين">الاثنين</option>
-      <option value="الثلاثاء">الثلاثاء</option><option value="الأربعاء">الأربعاء</option><option value="الخميس">الخميس</option>
-    </select>
-    <select id="slot" aria-label="وقت المعاينة">
-      <option value="">الوقت: أي وقت</option>
-      <option value="صباحًا">صباحًا</option><option value="بعد الظهر">بعد الظهر</option><option value="بعد ٦">بعد ٦</option>
-    </select>
+    <div class="pickrow" id="dayRow" role="group" aria-label="يوم المعاينة">
+      <button type="button" class="choice on" data-day="">أي يوم</button>
+      <button type="button" class="choice" data-day="السبت">السبت</button>
+      <button type="button" class="choice" data-day="الأحد">الأحد</button>
+      <button type="button" class="choice" data-day="الاثنين">الاثنين</button>
+      <button type="button" class="choice" data-day="الثلاثاء">الثلاثاء</button>
+      <button type="button" class="choice" data-day="الأربعاء">الأربعاء</button>
+      <button type="button" class="choice" data-day="الخميس">الخميس</button>
+    </div>
+    <div class="pickrow" id="slotRow" role="group" aria-label="وقت المعاينة">
+      <button type="button" class="choice on" data-slot="">أي وقت</button>
+      <button type="button" class="choice" data-slot="صباحًا">صباحًا</button>
+      <button type="button" class="choice" data-slot="بعد الظهر">بعد الظهر</button>
+      <button type="button" class="choice" data-slot="بعد 6">بعد 6</button>
+    </div>
     <button class="go" type="submit">ابعته للكونسلتانت</button>
+    <div class="next" id="leadnote">الكونسلتانت من المكتب بيكلمك على الرقم ده، وبيوصله اسمك وسؤالك والميعاد اللي اخترته.</div>
   </form>
   <button class="wa" id="waBtn" type="button">كمّل على واتساب مع المكتب</button>
-  <div class="src" id="leadnote" role="status">الاسم والرقم والميعاد بيتسجلوا هنا في النسخة التجريبية. في النسخة الشغالة بيروحوا للكونسلتانت على واتساب مع سؤال العميل، والميعاد بيتأكد من المكتب.</div>
 </div>
 
 <div class="card">
@@ -157,7 +170,7 @@ h2{font-size:22px;font-weight:600;margin:0 0 10px;color:var(--ink)}
   <div class="src" style="margin:0 0 12px">ده شكل الاستفسار في النسخة الشغالة: رسالة واتساب على رقم المكتب، وسطر إيميل لنفس الاستفسار.</div>
   <div class="wa-card">
     <div class="wa-head"><span class="wa-av">the5vs</span><span class="wa-name">مساعد the5vs · رسالة للمكتب</span></div>
-    <div class="wa-body" id="waPreview">استفسار جديد عن وحدة Creek Town ٢٦
+    <div class="wa-body" id="waPreview">استفسار جديد عن وحدة Sun Capital 26
 الاسم: —
 الموبايل: —
 سأل عن: —
@@ -166,7 +179,7 @@ h2{font-size:22px;font-weight:600;margin:0 0 10px;color:var(--ink)}
   </div>
   <div class="mail">
     <div class="mail-h">سطر الإيميل</div>
-    <div class="mail-body" id="mailPreview">الموضوع: استفسار جديد · Creek Town ٢٦ — الاسم — الموبايل — السؤال — المعاينة — الوقت</div>
+    <div class="mail-body" id="mailPreview">الموضوع: استفسار جديد · وحدة Sun Capital 26 — الاسم — الموبايل — السؤال — المعاينة — الوقت</div>
   </div>
   <div class="src" style="margin-top:12px">في النسخة التجريبية دي مفيش سيرفر، فالرسالة مش بتتبعت فعلًا: اللي فوق بيتحدّث من آخر استفسار سجلته على الصفحة، وبيفضل في المتصفح اللي انت عليه بس. زرار واتساب فوق بيفتح محادثة حقيقية مع رقم المكتب المنشور، وبيحط فيها نفس السطور قبل ما تبعت.</div>
 </div>
@@ -203,19 +216,34 @@ h2{font-size:22px;font-weight:600;margin:0 0 10px;color:var(--ink)}
   </table>
 </div>
 
+<div class="card">
+  <h2>المكتب بيكسب إيه</h2>
+  <div class="kv" style="margin-top:0">
+    <b>الاستفسار بيوصل كامل</b><span>الاسم والرقم والسؤال وميعاد المعاينة اللي المشتري اختاره، فالكونسلتانت بيكلمه وهو عارف هو عايز إيه.</span>
+    <b>اللي مش منشور بيتسأل مش بيتضيع</b><span>الدور والتشطيب، وميعاد الاستلام، وخطة الدفع، والمعاينة: أربع حاجات صفحة المكتب مش ناشرة، والصفحة دي بتسأل عنها بدل ما تسيب المشتري يمشي.</span>
+    <b>اليوم بيتقري في سطر واحد</b><span>عدد الاستفسارات، وأكتر سؤال، وآخر واحد إمتى. من غير تقرير ولا حد يفتح حاجة.</span>
+  </div>
+  <div class="src">مفيش رقم إضافي هنا: كل بند مبني على حاجة موجودة على الصفحة أو على صفحة المكتب. الأرقام المالية الوحيدة على الصفحة هي السعر المنشور وسعر المتر المحسوب منه.</div>
+</div>
+
 <div class="foot">
 نسخة تجريبية من the5vs · البيانات من صفحة المكتب على الإنترنت، والصفحة مش تابعة لـ Egypt Best Properties<br>
 الوحدة والمعروض والمطور ملك المكتب والمطور، وأي سعر أو توافر أو ميعاد بيتأكد من الكونسلتانت قبل أي حجز.
 </div>
 </main>
 
+<div class="sticky">
+  <span class="p">28,219,000 جنيه</span>
+  <a href="#leadcard">سيب رقمك</a>
+</div>
+
 <script>
 var OFFICE = "+201200030018";
 var UNIT = {
   title: "Landscape View Unit with Easy Installments at Creek Town",
-  price: "٢٨,٢١٩,٠٠٠ جنيه",
-  area: "١٥٦ م²", beds: "٤ غرف", baths: "٣ حمامات",
-  where: "Sun Capital Compound، ٦ أكتوبر", dev: "Arabia Holding",
+  price: "28,219,000 جنيه",
+  area: "156 م²", beds: "4 غرف", baths: "3 حمامات",
+  where: "Sun Capital Compound، 6 أكتوبر", dev: "Arabia Holding",
   url: "https://egyptbestproperties.com/en/property/26-landscape-view-unit-with-easy-installments-at-creek-town"
 };
 var chat = document.getElementById('chat');
@@ -229,7 +257,7 @@ function add(text, who){
 function answer(q){
   var t = q.trim();
   if (/سعر|كام|تمن|price/i.test(t)) return "سعر الوحدة على صفحة المكتب " + UNIT.price + ". السعر المعروض مش معناه إنه نهائي، والكونسلتانت يأكدلك آخر تحديث.";
-  if (/مساح|متر|area|م²/i.test(t)) return "المساحة " + UNIT.area + "، وفيها " + UNIT.beds + " و" + UNIT.baths + "، حسب صفحة المكتب.";
+  if (/مساح|متر|area/i.test(t)) return "المساحة " + UNIT.area + "، وفيها " + UNIT.beds + " و" + UNIT.baths + "، حسب صفحة المكتب.";
   if (/فين|مكان|موقع|where|كومبوند|كمبوند/i.test(t)) return "الوحدة في " + UNIT.where + "، والمطور " + UNIT.dev + ".";
   if (/مطور|شركة|developer/i.test(t)) return "المطور " + UNIT.dev + "، والوحدة معروضة كبيع أولي (Primary).";
   if (/دفع|تقسيط|مقدم|أقساط|install/i.test(t)) return "خطة الدفع مش منشورة على صفحة الوحدة، فمش هخترعلك رقم. سيب اسمك ورقمك، والكونسلتانت يبعتلك الخطة الرسمية.";
@@ -241,19 +269,31 @@ document.querySelectorAll('.quick button').forEach(function(b){
   b.addEventListener('click', function(){
     var q = b.getAttribute('data-q');
     add(q, 'me');
-    setTimeout(function(){ add(answer(q), 'bot'); }, 160);
+    setTimeout(function(){ add(answer(q), 'bot'); }, 150);
   });
 });
 document.querySelectorAll('#gapList button').forEach(function(b){
   b.addEventListener('click', function(){
     var q = b.getAttribute('data-ask');
     add('عايز أعرف: ' + q, 'me');
-    setTimeout(function(){ add("مش منشورة على صفحة المكتب، فمش هخترعها. اكتب اسمك ورقمك تحت وهيتبعتوا للكونسلتانت مع السؤال ده.", 'bot'); }, 160);
+    setTimeout(function(){ add("مش منشورة على صفحة المكتب، فمش هخترعها. اكتب اسمك ورقمك تحت وهيتبعتوا للكونسلتانت مع السؤال ده.", 'bot'); }, 150);
     var n = document.getElementById('name');
-    if (n) { n.scrollIntoView({block:'center'}); n.focus({preventScroll:true}); }
+    if (n){ n.scrollIntoView({block:'center'}); n.focus({preventScroll:true}); }
   });
 });
-var KEY = 'ebp_unit26_leads_v2';
+var picked = {day:'', slot:''};
+function wirePick(rowId, key){
+  var row = document.getElementById(rowId);
+  row.addEventListener('click', function(e){
+    var b = e.target.closest('button');
+    if (!b) return;
+    row.querySelectorAll('.choice').forEach(function(x){ x.classList.remove('on'); });
+    b.classList.add('on');
+    picked[key] = b.getAttribute('data-' + key);
+  });
+}
+wirePick('dayRow','day'); wirePick('slotRow','slot');
+var KEY = 'ebp_unit26_leads_v3';
 function load(){ try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch(e){ return []; } }
 function save(a){ try { localStorage.setItem(KEY, JSON.stringify(a)); } catch(e){} }
 function lastAsk(){
@@ -262,8 +302,8 @@ function lastAsk(){
 }
 function paintPreview(name, phone, asked, visit, time){
   var wa = document.getElementById('waPreview'), ml = document.getElementById('mailPreview');
-  if (wa) wa.innerHTML = 'استفسار جديد عن وحدة Creek Town ٢٦<br>الاسم: ' + name + '<br>الموبايل: ' + phone + '<br>سأل عن: ' + asked + '<br>المعاينة: ' + (visit||'—') + '<br>الوقت: ' + time;
-  if (ml) ml.textContent = 'الموضوع: استفسار جديد · Creek Town ٢٦ — ' + name + ' — ' + phone + ' — ' + asked + ' — ' + (visit||'—') + ' — ' + time;
+  if (wa) wa.innerHTML = 'استفسار جديد عن وحدة Sun Capital 26<br>الاسم: ' + name + '<br>الموبايل: ' + phone + '<br>سأل عن: ' + asked + '<br>المعاينة: ' + (visit||'—') + '<br>الوقت: ' + time;
+  if (ml) ml.textContent = 'الموضوع: استفسار جديد · وحدة Sun Capital 26 — ' + name + ' — ' + phone + ' — ' + asked + ' — ' + (visit||'—') + ' — ' + time;
 }
 function render(){
   var a = load(), tb = document.getElementById('logbody'), sum = document.getElementById('summary');
@@ -284,16 +324,15 @@ document.getElementById('lead').addEventListener('submit', function(e){
   e.preventDefault();
   var n = document.getElementById('name').value.trim();
   var p = document.getElementById('phone').value.trim();
-  var d = document.getElementById('day').value, s = document.getElementById('slot').value;
   var digits = p.replace(/[^0-9]/g,'');
   if (n.length < 2 || digits.length < 10){
-    document.getElementById('leadnote').textContent = 'اكتب اسم ورقم موبايل صحيحين، والرقم لازم يكون ١٠ أرقام على الأقل.';
+    document.getElementById('leadnote').textContent = 'اكتب اسم ورقم موبايل صحيحين، والرقم لازم يكون 10 أرقام على الأقل.';
     return;
   }
   var asked = lastAsk();
-  var visit = (d||s) ? ((d||'أي يوم') + ' · ' + (s||'أي وقت')) : '';
+  var visit = (picked.day||picked.slot) ? ((picked.day||'أي يوم') + ' · ' + (picked.slot||'أي وقت')) : '';
   var a = load();
-  var time = new Date().toLocaleTimeString('ar-EG',{hour:'2-digit',minute:'2-digit'});
+  var time = new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'});
   a.push({time:time, name:n, phone:p, asked:asked, visit:visit});
   save(a); render(); paintPreview(n, p, asked, visit, time);
   add('تمام يا ' + n + '، سجلت رقمك' + (visit? ' وميعاد المعاينة اللي تفضله (' + visit + ')' : '') + '. الكونسلتانت هيكلمك على ' + p + ' والسؤال اللي سألته بيتبعت معاهم.', 'bot');
@@ -305,8 +344,8 @@ document.getElementById('waBtn').addEventListener('click', function(){
   var name = last ? last.name : document.getElementById('name').value.trim();
   var phone = last ? last.phone : document.getElementById('phone').value.trim();
   var asked = last ? last.asked : lastAsk();
-  var visit = last ? last.visit : '';
-  var msg = 'استفسار عن وحدة Creek Town ٢٦ على موقعكم\n' +
+  var visit = last ? last.visit : ((picked.day||picked.slot) ? ((picked.day||'أي يوم') + ' · ' + (picked.slot||'أي وقت')) : '');
+  var msg = 'استفسار عن وحدة Sun Capital 26 على موقعكم\n' +
             (name ? 'الاسم: ' + name + '\n' : '') +
             (phone ? 'الموبايل: ' + phone + '\n' : '') +
             'السؤال: ' + asked + '\n' +
@@ -314,7 +353,7 @@ document.getElementById('waBtn').addEventListener('click', function(){
             'الرابط: ' + UNIT.url;
   var digits = OFFICE.replace(/[^0-9]/g, '');
   var link = 'https://wa.me/' + digits + '?text=' + encodeURIComponent(msg);
-  if (!/^\d{8,15}$/.test(digits) || link.indexOf('https://wa.me/') !== 0){ link = 'https://wa.me/' + digits; }
+  if (!/^[0-9]{8,15}$/.test(digits)) link = 'https://wa.me/' + digits;
   window.open(link, '_blank', 'noopener');
 });
 render();
