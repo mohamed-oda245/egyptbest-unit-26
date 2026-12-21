@@ -101,7 +101,7 @@ h2{font-size:17px;margin:0 0 10px}
 
 <div class="card">
   <h2>اسأل عن الوحدة</h2>
-  <div class="chat" id="chat">
+  <div class="chat" id="chat" role="log" aria-live="polite">
     <div class="msg bot">أهلًا بيك. أنا مساعد بيجاوب على أسئلة الوحدة دي من البيانات اللي المكتب ناشرها. اسأل عن السعر أو المساحة أو المكان، أو قولّي عايز تكلم حد.</div>
   </div>
   <div class="quick">
@@ -117,21 +117,21 @@ h2{font-size:17px;margin:0 0 10px}
 <div class="card" id="leadcard">
   <h2>سيب رقمك · واختار ميعاد معاينة يناسبك</h2>
   <form id="lead">
-    <input id="name" placeholder="الاسم" autocomplete="name" required>
-    <input id="phone" placeholder="الموبايل" inputmode="tel" autocomplete="tel" required>
-    <select id="day">
+    <input id="name" placeholder="الاسم" aria-label="الاسم" autocomplete="name" required>
+    <input id="phone" placeholder="الموبايل" aria-label="رقم الموبايل" inputmode="tel" autocomplete="tel" required>
+    <select id="day" aria-label="يوم المعاينة">
       <option value="">ميعاد المعاينة: أي يوم يناسبكم</option>
       <option value="السبت">السبت</option><option value="الأحد">الأحد</option><option value="الاثنين">الاثنين</option>
       <option value="الثلاثاء">الثلاثاء</option><option value="الأربعاء">الأربعاء</option><option value="الخميس">الخميس</option>
     </select>
-    <select id="slot">
+    <select id="slot" aria-label="وقت المعاينة">
       <option value="">الوقت: أي وقت</option>
       <option value="صباحًا">صباحًا</option><option value="بعد الظهر">بعد الظهر</option><option value="بعد ٦">بعد ٦</option>
     </select>
     <button class="go" type="submit">ابعته للكونسلتانت</button>
   </form>
   <button class="wa" id="waBtn" type="button">كمّل على واتساب مع المكتب</button>
-  <div class="src" id="leadnote">الاسم والرقم والميعاد بيتسجلوا هنا في النسخة التجريبية. في النسخة الشغالة بيروحوا للكونسلتانت على واتساب مع سؤال العميل، والميعاد بيتأكد من المكتب.</div>
+  <div class="src" id="leadnote" role="status">الاسم والرقم والميعاد بيتسجلوا هنا في النسخة التجريبية. في النسخة الشغالة بيروحوا للكونسلتانت على واتساب مع سؤال العميل، والميعاد بيتأكد من المكتب.</div>
 </div>
 
 <div class="card">
@@ -178,7 +178,7 @@ h2{font-size:17px;margin:0 0 10px}
 
 <div class="card log">
   <h2>سجل اليوم · مين سأل عن إيه</h2>
-  <div class="summary" id="summary">النهاردة: صفر استفسارات.</div>
+  <div class="summary" id="summary" aria-live="polite">النهاردة: صفر استفسارات.</div>
   <table>
     <thead><tr><th>الوقت</th><th>الاسم</th><th>الموبايل</th><th>سأل عن</th><th>المعاينة</th></tr></thead>
     <tbody id="logbody"><tr><td colspan="5" class="empty">لسه مفيش حد سأل النهاردة.</td></tr></tbody>
