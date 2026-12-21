@@ -114,8 +114,8 @@ button.wa{background:#25d366;color:#08331c;border:0;border-radius:var(--r);paddi
 </div>
 
 <div class="card">
-  <h2>اللي المكتب مش ناشره · اسأل عنه في دوسة</h2>
-  <div class="src" style="margin:0 0 8px">دول الحاجات اللي المشتري بيسأل عنها ومش موجودة على صفحة الوحدة، فالصفحة مش بتخترعها وبتسأله هو.</div>
+  <h2>اللي المكتب مش ناشره · اسأل عنه بدوسة واحدة</h2>
+  <div class="src" style="margin:0 0 8px">دول الحاجات اللي المشتري بيسأل عنها ومش موجودة على صفحة الوحدة، فالصفحة مش بتخترعها وبتسأل المشتري عنها.</div>
   <div class="gap" id="gapList">
     <div class="gap-row"><b>الدور والتشطيب</b><button type="button" data-ask="الدور والتشطيب">اسأل عن دي</button></div>
     <div class="gap-row"><b>ميعاد الاستلام</b><button type="button" data-ask="ميعاد الاستلام">اسأل عن دي</button></div>
@@ -159,10 +159,10 @@ button.wa{background:#25d366;color:#08331c;border:0;border-radius:var(--r);paddi
       <button type="button" class="choice" data-slot="بعد الظهر">بعد الظهر</button>
       <button type="button" class="choice" data-slot="بعد 6">بعد 6</button>
     </div>
-    <button class="go" type="submit">ابعته للكونسلتانت</button>
-    <div class="next" id="leadnote">الكونسلتانت من المكتب بيكلمك على الرقم ده، وبيوصله اسمك وسؤالك والميعاد اللي اخترته.</div>
+    <button class="go" type="submit">ابعته للمستشار</button>
+    <div class="next" id="leadnote">المستشار من المكتب بيكلمك على الرقم ده، وبيوصله اسمك وسؤالك والميعاد اللي اخترته.</div>
   </form>
-  <button class="wa" id="waBtn" type="button">كمّل على واتساب مع المكتب</button>
+  <button class="wa" id="waBtn" type="button">كلّم المكتب على واتساب</button>
 </div>
 
 <div class="card">
@@ -191,7 +191,7 @@ button.wa{background:#25d366;color:#08331c;border:0;border-radius:var(--r);paddi
       <div class="ba-h">صفحة الوحدة عند المكتب</div>
       <ul>
         <li>السعر والمساحة والغرف معروضة.</li>
-        <li>السؤال بيروح لمكالمة أو فورم، والرد بيستنى حد من الفريق.</li>
+        <li>السؤال بيروح لمكالمة أو نموذج، والرد بيستنى حد من الفريق.</li>
         <li>مفيش مكان بيقول للعميل إيه اللي حصل بعد ما ساب رقمه.</li>
       </ul>
     </div>
@@ -219,7 +219,7 @@ button.wa{background:#25d366;color:#08331c;border:0;border-radius:var(--r);paddi
 <div class="card">
   <h2>المكتب بيكسب إيه</h2>
   <div class="kv" style="margin-top:0">
-    <b>الاستفسار بيوصل كامل</b><span>الاسم والرقم والسؤال وميعاد المعاينة اللي المشتري اختاره، فالكونسلتانت بيكلمه وهو عارف هو عايز إيه.</span>
+    <b>الاستفسار بيوصل كامل</b><span>الاسم والرقم والسؤال وميعاد المعاينة اللي المشتري اختاره، فالمستشار بيكلمه وهو عارف هو عايز إيه.</span>
     <b>اللي مش منشور بيتسأل مش بيتضيع</b><span>الدور والتشطيب، وميعاد الاستلام، وخطة الدفع، والمعاينة: أربع حاجات صفحة المكتب مش ناشرة، والصفحة دي بتسأل عنها بدل ما تسيب المشتري يمشي.</span>
     <b>اليوم بيتقري في سطر واحد</b><span>عدد الاستفسارات، وأكتر سؤال، وآخر واحد إمتى. من غير تقرير ولا حد يفتح حاجة.</span>
   </div>
@@ -228,7 +228,7 @@ button.wa{background:#25d366;color:#08331c;border:0;border-radius:var(--r);paddi
 
 <div class="foot">
 نسخة تجريبية من the5vs · البيانات من صفحة المكتب على الإنترنت، والصفحة مش تابعة لـ Egypt Best Properties<br>
-الوحدة والمعروض والمطور ملك المكتب والمطور، وأي سعر أو توافر أو ميعاد بيتأكد من الكونسلتانت قبل أي حجز.
+الوحدة والمعروض ملك المكتب والمطور، وأي سعر أو توافر أو ميعاد بيتأكد من المستشار قبل أي حجز.
 </div>
 </main>
 
@@ -256,14 +256,14 @@ function add(text, who){
 }
 function answer(q){
   var t = q.trim();
-  if (/سعر|كام|تمن|price/i.test(t)) return "سعر الوحدة على صفحة المكتب " + UNIT.price + ". السعر المعروض مش معناه إنه نهائي، والكونسلتانت يأكدلك آخر تحديث.";
+  if (/سعر|كام|تمن|price/i.test(t)) return "سعر الوحدة على صفحة المكتب " + UNIT.price + ". السعر المعروض مش معناه إنه نهائي، والمستشار يأكدلك آخر تحديث.";
   if (/مساح|متر|area/i.test(t)) return "المساحة " + UNIT.area + "، وفيها " + UNIT.beds + " و" + UNIT.baths + "، حسب صفحة المكتب.";
   if (/فين|مكان|موقع|where|كومبوند|كمبوند/i.test(t)) return "الوحدة في " + UNIT.where + "، والمطور " + UNIT.dev + ".";
   if (/مطور|شركة|developer/i.test(t)) return "المطور " + UNIT.dev + "، والوحدة معروضة كبيع أولي (Primary).";
-  if (/دفع|تقسيط|مقدم|أقساط|install/i.test(t)) return "خطة الدفع مش منشورة على صفحة الوحدة، فمش هخترعلك رقم. سيب اسمك ورقمك، والكونسلتانت يبعتلك الخطة الرسمية.";
-  if (/دور|تشطيب|استلام|معاينة|معاينه/i.test(t)) return "الحاجة دي مش منشورة على صفحة الوحدة. اقدر اسجلها كسؤال مع اسمك ورقمك، والكونسلتانت يرد عليك فيها.";
-  if (/كلم|اتصال|حد|مكالمة|consultant/i.test(t)) return "خانة الاسم والرقم تحت. سيبهم، والكونسلتانت يكلمك، والسؤال اللي سألته بيتبعت معاهم.";
-  return "الحاجة دي مش موجودة في بيانات الوحدة اللي المكتب ناشرها، ومش هخترع إجابة. اقدر اسجل سؤالك مع اسمك ورقمك والكونسلتانت يرد عليك.";
+  if (/دفع|تقسيط|مقدم|أقساط|install/i.test(t)) return "خطة الدفع مش منشورة على صفحة الوحدة، فمش هخترعلك رقم. سيب اسمك ورقمك، والمستشار يبعتلك الخطة الرسمية.";
+  if (/دور|تشطيب|استلام|معاينة|معاينه/i.test(t)) return "الحاجة دي مش منشورة على صفحة الوحدة. اقدر اسجلها كسؤال مع اسمك ورقمك، والمستشار يرد عليك فيها.";
+  if (/كلم|اتصال|حد|مكالمة|consultant/i.test(t)) return "خانة الاسم والرقم تحت. سيبهم، والمستشار يكلمك، والسؤال اللي سألته بيتبعت معاهم.";
+  return "الحاجة دي مش موجودة في بيانات الوحدة اللي المكتب ناشرها، ومش هخترع إجابة. اقدر اسجل سؤالك مع اسمك ورقمك والمستشار يرد عليك.";
 }
 document.querySelectorAll('.quick button').forEach(function(b){
   b.addEventListener('click', function(){
@@ -276,7 +276,7 @@ document.querySelectorAll('#gapList button').forEach(function(b){
   b.addEventListener('click', function(){
     var q = b.getAttribute('data-ask');
     add('عايز أعرف: ' + q, 'me');
-    setTimeout(function(){ add("مش منشورة على صفحة المكتب، فمش هخترعها. اكتب اسمك ورقمك تحت وهيتبعتوا للكونسلتانت مع السؤال ده.", 'bot'); }, 150);
+    setTimeout(function(){ add("مش منشورة على صفحة المكتب، فمش هخترعها. اكتب اسمك ورقمك تحت وهيتبعتوا للمستشار مع السؤال ده.", 'bot'); }, 150);
     var n = document.getElementById('name');
     if (n){ n.scrollIntoView({block:'center'}); n.focus({preventScroll:true}); }
   });
@@ -335,7 +335,7 @@ document.getElementById('lead').addEventListener('submit', function(e){
   var time = new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'});
   a.push({time:time, name:n, phone:p, asked:asked, visit:visit});
   save(a); render(); paintPreview(n, p, asked, visit, time);
-  add('تمام يا ' + n + '، سجلت رقمك' + (visit? ' وميعاد المعاينة اللي تفضله (' + visit + ')' : '') + '. الكونسلتانت هيكلمك على ' + p + ' والسؤال اللي سألته بيتبعت معاهم.', 'bot');
+  add('تمام يا ' + n + '، سجلت رقمك' + (visit? ' وميعاد المعاينة اللي تفضله (' + visit + ')' : '') + '. المستشار هيكلمك على ' + p + ' والسؤال اللي سألته بيتبعت معاهم.', 'bot');
   document.getElementById('lead').reset();
   document.getElementById('leadcard').scrollIntoView({block:'center'});
 });
