@@ -305,20 +305,26 @@ function paintPreview(name, phone, asked, visit, time){
   if (wa) wa.innerHTML = 'استفسار جديد عن وحدة Sun Capital 26<br>الاسم: ' + name + '<br>الموبايل: ' + phone + '<br>سأل عن: ' + asked + '<br>المعاينة: ' + (visit||'—') + '<br>الوقت: ' + time;
   if (ml) ml.textContent = 'الموضوع: استفسار جديد · وحدة Sun Capital 26 — ' + name + ' — ' + phone + ' — ' + asked + ' — ' + (visit||'—') + ' — ' + time;
 }
+function fmt12(hhmm){
+  var p = String(hhmm||'').split(':'), h = parseInt(p[0],10), m = p[1]||'00';
+  if (isNaN(h)) return hhmm || '—';
+  var mer = h < 12 ? 'ص' : 'م', h12 = h % 12; if (h12 === 0) h12 = 12;
+  return h12 + ':' + m + ' ' + mer;
+}
 function render(){
   var a = load(), tb = document.getElementById('logbody'), sum = document.getElementById('summary');
   if (!a.length){
     tb.innerHTML = '<tr><td colspan="5" class="empty">لسه مفيش حد سأل النهاردة.</td></tr>';
-    sum.textContent = 'النهاردة: صفر استفسارات.';
+    sum.textContent = 'النهاردة: صفر استفسارات · أكتر سؤال: — · آخر استفسار: —';
     return;
   }
   tb.innerHTML = a.map(function(r){
-    return '<tr><td>' + r.time + '</td><td>' + r.name + '</td><td>' + r.phone + '</td><td>' + r.asked + '</td><td>' + (r.visit||'—') + '</td></tr>';
+    return '<tr><td>' + fmt12(r.time) + '</td><td>' + r.name + '</td><td>' + r.phone + '</td><td>' + r.asked + '</td><td>' + (r.visit||'—') + '</td></tr>';
   }).join('');
   var counts = {};
   a.forEach(function(r){ counts[r.asked] = (counts[r.asked]||0)+1; });
   var top = Object.keys(counts).sort(function(x,y){ return counts[y]-counts[x]; })[0];
-  sum.textContent = 'النهاردة: ' + a.length + (a.length===1?' استفسار':' استفسارات') + '، أكتر سؤال: ' + top + '، آخر واحد ' + a[a.length-1].time + '.';
+  sum.textContent = 'النهاردة: ' + a.length + (a.length===1?' استفسار':' استفسارات') + ' · أكتر سؤال: ' + (top||'—') + ' · آخر استفسار: ' + fmt12(a[a.length-1].time);
 }
 document.getElementById('lead').addEventListener('submit', function(e){
   e.preventDefault();
