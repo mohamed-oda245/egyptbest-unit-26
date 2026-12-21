@@ -38,6 +38,22 @@ button.go:hover{background:var(--accent2)}
 .foot{font-size:13px;color:var(--muted);text-align:center;padding:8px 0 24px}
 .ok{background:#eef4f2;border:1px solid #cfe3dc;color:#0b5f49;border-radius:10px;padding:12px;font-size:15px}
 h2{font-size:17px;margin:0 0 10px}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ba-col{background:#fbfcfc;border:1px solid var(--line);border-radius:12px;padding:12px}
+.ba-col.now{background:#eef4f2;border-color:#cfe3dc}
+.ba-h{font-weight:700;font-size:15px;margin-bottom:6px}
+.ba ul{margin:0;padding-inline-start:18px;font-size:14px}
+.ba li{margin:4px 0}
+.wa{background:#e7f6ee;border:1px solid #cfe9dd;border-radius:14px;padding:12px;max-width:520px}
+.wa-head{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.wa-av{background:var(--accent);color:#fff;border-radius:50%;width:30px;height:30px;display:inline-flex;align-items:center;justify-content:center;font-size:11px}
+.wa-name{font-size:13px;color:var(--muted)}
+.wa-body{background:#fff;border-radius:10px;padding:10px 12px;font-size:14px;line-height:1.9;white-space:pre-wrap}
+.mail{margin-top:12px;border:1px solid var(--line);border-radius:12px;padding:12px;background:#fbfcfc}
+.mail-h{font-size:13px;color:var(--muted);margin-bottom:6px}
+.mail-body{font-size:14px;line-height:1.8}
+@media(max-width:640px){.ba{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body>
@@ -87,6 +103,46 @@ h2{font-size:17px;margin:0 0 10px}
   <div class="src" id="leadnote">الاسم والرقم بيتسجلوا هنا في النسخة التجريبية، وفي الشكل النهائي بيروحوا للكونسلتانت على واتساب مع سؤال العميل.</div>
 </div>
 
+
+<div class="card">
+  <h2>قبل وبعد، على نفس الوحدة</h2>
+  <div class="ba">
+    <div class="ba-col">
+      <div class="ba-h">صفحة الوحدة عند المكتب</div>
+      <ul>
+        <li>السعر والمساحة والغرف معروضة.</li>
+        <li>السؤال بيروح لمكالمة أو فورم، والرد بيستنى حد من الفريق.</li>
+        <li>مفيش مكان بيقول للعميل إيه اللي حصل بعد ما ساب رقمه.</li>
+      </ul>
+    </div>
+    <div class="ba-col now">
+      <div class="ba-h">الصفحة دي</div>
+      <ul>
+        <li>نفس السعر ونفس المساحة، من نفس الصفحة.</li>
+        <li>السؤال بياخد إجابة فورًا من البيانات المنشورة، من غير ما حد يرد.</li>
+        <li>الاسم والرقم والسؤال بيتسجلوا في سطر واحد بوقته، والمكتب بيشوفهم.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="src">مفيش رقم جديد في المقارنة دي: كل اللي مكتوب عن صفحة المكتب هو اللي صفحة المكتب بتعمله فعلًا، واللي مكتوب عن الصفحة دي هو اللي بتعمله فعلًا.</div>
+</div>
+
+<div class="card">
+  <h2>اللي المكتب بيستلمه</h2>
+  <div class="src" style="margin:0 0 12px">ده شكل الاستفسار في النسخة الشغالة: رسالة واتساب على رقم المكتب، وسطر إيميل لنفس الاستفسار.</div>
+  <div class="wa">
+    <div class="wa-head">
+      <span class="wa-av">the5vs</span>
+      <span class="wa-name">مساعد the5vs · رسالة للمكتب</span>
+    </div>
+    <div class="wa-body" id="waPreview">استفسار جديد عن وحدة Creek Town ٢٦<br>الاسم: —<br>الموبايل: —<br>سأل عن: —<br>الوقت: —</div>
+  </div>
+  <div class="mail">
+    <div class="mail-h">سطر الإيميل</div>
+    <div class="mail-body" id="mailPreview">الموضوع: استفسار جديد · Creek Town ٢٦ — الاسم — الموبايل — السؤال — الوقت</div>
+  </div>
+  <div class="src" style="margin-top:12px">في النسخة التجريبية دي مفيش سيرفر، فالرسالة مش بتتبعت فعلًا: اللي بتشوفه فوق بيتحدّث من آخر استفسار سجلته على الصفحة، وبيفضل في المتصفح اللي انت عليه بس.</div>
+</div>
 <div class="card log">
   <h2>سجل اليوم · مين سأل عن إيه</h2>
   <table>
@@ -137,6 +193,14 @@ document.querySelectorAll('.quick button').forEach(function(b){
     setTimeout(function(){ add(answer(q), 'bot'); }, 180);
   });
 });
+
+function paintPreview(name, phone, asked, time){
+  var wa = document.getElementById('waPreview');
+  var ml = document.getElementById('mailPreview');
+  if (wa) wa.innerHTML = 'استفسار جديد عن وحدة Creek Town ٢٦<br>الاسم: ' + name + '<br>الموبايل: ' + phone + '<br>سأل عن: ' + asked + '<br>الوقت: ' + time;
+  if (ml) ml.textContent = 'الموضوع: استفسار جديد · Creek Town ٢٦ — ' + name + ' — ' + phone + ' — ' + asked + ' — ' + time;
+}
+
 var KEY = 'ebp_unit26_leads';
 function load(){ try { return JSON.parse(localStorage.getItem(KEY) || '[]'); } catch(e){ return []; } }
 function save(a){ try { localStorage.setItem(KEY, JSON.stringify(a)); } catch(e){} }
@@ -162,11 +226,13 @@ document.getElementById('lead').addEventListener('submit', function(e){
   var a = load();
   a.push({time:new Date().toLocaleTimeString('ar-EG',{hour:'2-digit',minute:'2-digit'}), name:n, phone:p, asked:asked});
   save(a); render();
+  paintPreview(n, p, asked, a[a.length-1].time);
   add('تمام يا ' + n + '، سجلت رقمك. الكونسلتانت هيكلمك على ' + p + '. سؤالك: ' + asked, 'bot');
   document.getElementById('lead').reset();
   document.getElementById('leadcard').scrollIntoView({block:'center'});
 });
 render();
+if (load().length){ var last = load()[load().length-1]; paintPreview(last.name, last.phone, last.asked, last.time); }
 </script>
 </body>
 </html>
