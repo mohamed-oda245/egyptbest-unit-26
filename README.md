@@ -1,0 +1,32 @@
+# Egypt Best, unit 26: a demo page
+
+A single page that presents one real listing from Egypt Best Properties' own website, with a small
+assistant that answers questions about it. Arabic, right to left.
+
+**Live:** https://mohamed-oda245.github.io/egyptbest-unit-26/
+
+## What this is, and what it is not
+
+This is a demo built by the5vs from the office's published listing for one unit, read on 21 December
+2026. It is not affiliated with Egypt Best Properties, it is not their page, and it makes no claim that
+we have done work for them.
+
+Every number on the page comes from the office's own listing page: the 156 m², the four bedrooms, the
+three bathrooms, the 28,219,000 EGP price, the developer, the compound and the location. The one number
+that is computed is the price per metre, 180,891 EGP, and the page says on its face that it is computed
+from the price and the area.
+
+Where the office published nothing, the page says so and asks the buyer instead of inventing an answer:
+floor and finishing, handover date, payment plan, and viewing. It also repeats the office's own title for
+the unit even where it disagrees with the compound data, and says that it is doing so.
+
+## What it does not do
+
+- It does not book, reserve, price anything new, or take a payment. The form at the bottom is a demo and
+  sends nothing anywhere.
+- It does not store or transmit anything; everything runs in the page.
+- It is not connected to Egypt Best's site, CRM or listings.
+- There are no automated tests. It is one HTML file, and the only check is opening it and reading it
+  against the listing it was built from.
+
+A demo by the5vs.
