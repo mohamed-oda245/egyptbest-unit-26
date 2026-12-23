@@ -1,5 +1,7 @@
 # Egypt Best, unit 26: a demo page
 
+[![checks](https://github.com/mohamed-oda245/egyptbest-unit-26/actions/workflows/checks.yml/badge.svg)](https://github.com/mohamed-oda245/egyptbest-unit-26/actions/workflows/checks.yml)
+
 A single page that presents one real listing from Egypt Best Properties' own website, with a small
 assistant that answers questions about it. Arabic, right to left.
 
@@ -26,7 +28,9 @@ the unit even where it disagrees with the compound data, and says that it is doi
   sends nothing anywhere.
 - It does not store or transmit anything; everything runs in the page.
 - It is not connected to Egypt Best's site, CRM or listings.
-- There are no automated tests. It is one HTML file, and the only check is opening it and reading it
-  against the listing it was built from.
+- There is no automated check of the figures themselves, because only the office can confirm its own
+  listing. What is checked on every push is that the page agrees with itself: `tests/test_listing_numbers.py`
+  (12 checks) proves the price per metre is the price over the area, that the structured data carries the
+  same price as the visible text, and that the page still says the price per metre is computed.
 
 A demo by the5vs.
