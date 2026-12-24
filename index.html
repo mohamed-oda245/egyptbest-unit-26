@@ -162,7 +162,7 @@ button.wa{background:#25d366;color:#08331c;border:0;border-radius:var(--r);paddi
       <button type="button" class="choice" data-slot="بعد 6">بعد 6</button>
     </div>
     <button class="go" type="submit">ابعته للمستشار</button>
-    <div class="next" id="leadnote">المستشار من المكتب بيكلمك على الرقم ده، وبيوصله اسمك وسؤالك والميعاد اللي اخترته.</div>
+    <div class="next" id="leadnote">الاستفسار بيتبعت للمكتب على واتساب: الرسالة بتفتح جاهزة على رقم المكتب المنشور، وانت بتدوس إرسال.</div>
   </form>
   <button class="wa" id="waBtn" type="button">كلّم المكتب على واتساب</button>
 </div>
@@ -183,7 +183,7 @@ button.wa{background:#25d366;color:#08331c;border:0;border-radius:var(--r);paddi
     <div class="mail-h">سطر الإيميل</div>
     <div class="mail-body" id="mailPreview">الموضوع: استفسار جديد · وحدة Sun Capital 26 — الاسم — الموبايل — السؤال — المعاينة — الوقت</div>
   </div>
-  <div class="src" style="margin-top:12px">في النسخة التجريبية دي مفيش سيرفر، فالرسالة مش بتتبعت فعلًا: اللي فوق بيتحدّث من آخر استفسار سجلته على الصفحة، وبيفضل في المتصفح اللي انت عليه بس. زرار واتساب فوق بيفتح محادثة حقيقية مع رقم المكتب المنشور، وبيحط فيها نفس السطور قبل ما تبعت.</div>
+  <div class="src" style="margin-top:12px">الاستفسار بيوصل للمكتب على واتساب: الصفحة بتجهّز الرسالة وتفتح محادثة واتساب على رقم المكتب المنشور، وانت بتدوس إرسال. اللي فوق بيتعرض هنا كمان، وبيفضل في المتصفح اللي انت عليه بس. مفيش سيرفر ومفيش تخزين عندنا ومفيش حد بيتصل من غير علمك.</div>
 </div>
 
 <div class="card">
@@ -345,16 +345,16 @@ document.getElementById('lead').addEventListener('submit', function(e){
   var time = new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'});
   a.push({time:time, name:n, phone:p, asked:asked, visit:visit});
   save(a); render(); paintPreview(n, p, asked, visit, time);
-  add('تمام يا ' + n + '، سجلت رقمك' + (visit? ' وميعاد المعاينة اللي تفضله (' + visit + ')' : '') + '. المستشار هيكلمك على ' + p + ' والسؤال اللي سألته بيتبعت معاهم.', 'bot');
+  var link = waLink(n, p, asked, visit);
+  var w = window.open(link, '_blank', 'noopener');
+  document.getElementById('leadnote').textContent = w
+    ? 'اتفتحت محادثة واتساب المكتب برسالة فيها اسمك ورقمك وسؤالك' + (visit? ' والميعاد اللي اخترته' : '') + '. دوس إرسال، والرسالة توصل للمستشار على ' + p + '.'
+    : 'المتصفح منع فتح واتساب لوحده. دوس زرار «كلّم المكتب على واتساب» تحت، والرسالة هتفتح بنفس السطور.';
+  add('تمام يا ' + n + '، الرسالة اتجهزت على واتساب المكتب' + (visit? ' ومعاها ميعاد المعاينة اللي تفضله (' + visit + ')' : '') + '. دوس إرسال وهتوصل للمستشار على ' + p + '.', 'bot');
   document.getElementById('lead').reset();
   document.getElementById('leadcard').scrollIntoView({block:'center'});
 });
-document.getElementById('waBtn').addEventListener('click', function(){
-  var a = load(), last = a.length ? a[a.length-1] : null;
-  var name = last ? last.name : document.getElementById('name').value.trim();
-  var phone = last ? last.phone : document.getElementById('phone').value.trim();
-  var asked = last ? last.asked : lastAsk();
-  var visit = last ? last.visit : ((picked.day||picked.slot) ? ((picked.day||'أي يوم') + ' · ' + (picked.slot||'أي وقت')) : '');
+function waLink(name, phone, asked, visit){
   var msg = 'استفسار عن وحدة Sun Capital 26 على موقعكم\n' +
             (name ? 'الاسم: ' + name + '\n' : '') +
             (phone ? 'الموبايل: ' + phone + '\n' : '') +
@@ -364,7 +364,15 @@ document.getElementById('waBtn').addEventListener('click', function(){
   var digits = OFFICE.replace(/[^0-9]/g, '');
   var link = 'https://wa.me/' + digits + '?text=' + encodeURIComponent(msg);
   if (!/^[0-9]{8,15}$/.test(digits)) link = 'https://wa.me/' + digits;
-  window.open(link, '_blank', 'noopener');
+  return link;
+}
+document.getElementById('waBtn').addEventListener('click', function(){
+  var a = load(), last = a.length ? a[a.length-1] : null;
+  var name = last ? last.name : document.getElementById('name').value.trim();
+  var phone = last ? last.phone : document.getElementById('phone').value.trim();
+  var asked = last ? last.asked : lastAsk();
+  var visit = last ? last.visit : ((picked.day||picked.slot) ? ((picked.day||'أي يوم') + ' · ' + (picked.slot||'أي وقت')) : '');
+  window.open(waLink(name, phone, asked, visit), '_blank', 'noopener');
 });
 render();
 if (load().length){ var l = load()[load().length-1]; paintPreview(l.name, l.phone, l.asked, l.visit, l.time); }

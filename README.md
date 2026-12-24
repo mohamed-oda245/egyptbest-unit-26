@@ -24,9 +24,12 @@ the unit even where it disagrees with the compound data, and says that it is doi
 
 ## What it does not do
 
-- It does not book, reserve, price anything new, or take a payment. The form at the bottom is a demo and
-  sends nothing anywhere.
-- It does not store or transmit anything; everything runs in the page.
+- It does not book, reserve, price anything new, or take a payment. The form at the bottom writes the
+  enquiry out and opens the office's own WhatsApp on the published number, with the buyer's name, number,
+  question and preferred viewing time in the message. The buyer presses send; the message then arrives in
+  the office's WhatsApp, where a person reads it.
+- It stores nothing on a server and sends nothing by itself; the record in the page stays in the browser it
+  was typed in.
 - It is not connected to Egypt Best's site, CRM or listings.
 - There is no automated check of the figures themselves, because only the office can confirm its own
   listing. What is checked on every push is that the page agrees with itself: `tests/test_listing_numbers.py`
