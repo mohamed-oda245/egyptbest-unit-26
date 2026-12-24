@@ -58,8 +58,10 @@ def main():
     readme = README.read_text(encoding="utf-8")
     check("README says it is not affiliated",
           "It is not affiliated with Egypt Best Properties" in readme, True)
-    check("README says the form sends nothing",
-          "form at the bottom is a demo" in readme and "sends nothing anywhere" in readme, True)
+    check("README says the enquiry reaches the office on WhatsApp",
+          "opens the office's own WhatsApp" in readme and "The buyer presses send" in readme, True)
+    check("page tells the buyer the message opens in WhatsApp and they press send",
+          "وانت بتدوس إرسال" in page, True)
 
     print()
     if FAILS:
